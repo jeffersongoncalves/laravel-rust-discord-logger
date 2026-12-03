@@ -2,6 +2,10 @@
 
 # Laravel Rust Discord Logger
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-discord-logger/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-discord-logger/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-discord-logger/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square)](LICENSE.md)
+
 Send [Laravel for Rust](https://laravel.com/rust) logs to Discord — built for production: **error grouping**, **deduplication** with a summary, **rate limiting**, **redaction**, **per-level webhooks and mentions**, and **background delivery** with 429/5xx retries. Without a webhook URL it registers nothing, so local and test runs stay silent.
 
 Rust port of [jeffersongoncalves/laravel-discord-logger](https://github.com/jeffersongoncalves/laravel-discord-logger).
