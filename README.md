@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-discord-logger](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-discord-logger = "0.2"
+jeffersongoncalves-laravel-rust-discord-logger = "0.2"
 ```
 
 Register the provider in `src/app.rs`:

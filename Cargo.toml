@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-discord-logger"
+name = "jeffersongoncalves-laravel-rust-discord-logger"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,6 +8,9 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-discord-logger"
 keywords = ["laravel", "discord", "logging", "tracing"]
 categories = ["development-tools::debugging"]
+
+[lib]
+name = "laravel_rust_discord_logger"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
